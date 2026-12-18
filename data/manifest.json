@@ -1,6 +1,6 @@
 {
   "schema": "sago-hydro-manifest/1",
-  "generated_at": "2026-12-18T19:53:49+08:00",
+  "generated_at": "2026-12-19T06:01:15+08:00",
   "files": {
     "hydro.json": {
       "path": "data/hydro.json",
@@ -13,9 +13,9 @@
     },
     "hourly.json": {
       "path": "data/hourly.json",
-      "bytes": 149477,
-      "sha256": "33d479b1f88a95d4ca0d7569c5a8e8bfd3ddfdf8c0013741df6624d8319ebafd",
-      "generated_at": "2026-12-18T19:53:49+08:00"
+      "bytes": 148619,
+      "sha256": "9a95b83ce04768fa255d431af84823f2df4c42b63a83af086c025a32ef117129",
+      "generated_at": "2026-12-19T06:01:15+08:00"
     }
   }
 }
